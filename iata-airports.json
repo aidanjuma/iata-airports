@@ -8532,18 +8532,6 @@
     "tz": "Africa/Lagos"
   },
   {
-    "icao": "DNTZ",
-    "iata": "NBE",
-    "name": "Enfidha Zine El Abidine Ben Ali International Airport",
-    "city": "Enfidha",
-    "state": "Susah",
-    "country": "TN",
-    "elevation": 21,
-    "lat": 36.075833,
-    "lon": 10.438611,
-    "tz": "Africa/Tunis"
-  },
-  {
     "icao": "DNYO",
     "iata": "YOL",
     "name": "Yola Airport",
@@ -8661,6 +8649,18 @@
     "elevation": 9,
     "lat": 35.7580986023,
     "lon": 10.754699707,
+    "tz": "Africa/Tunis"
+  },
+  {
+    "icao": "DTNH",
+    "iata": "NBE",
+    "name": "Enfidha - Hammamet International Airport",
+    "city": "Enfidha",
+    "state": "Susah",
+    "country": "TN",
+    "elevation": 21,
+    "lat": 36.075833,
+    "lon": 10.438611,
     "tz": "Africa/Tunis"
   },
   {
@@ -47688,18 +47688,6 @@
     "tz": "Europe/Lisbon"
   },
   {
-    "icao": "LPCV",
-    "iata": "COV",
-    "name": "Covilha Airport",
-    "city": "",
-    "state": "Castelo-Branco",
-    "country": "PT",
-    "elevation": 1572,
-    "lat": 40.2648010254,
-    "lon": -7.4799599648,
-    "tz": "Europe/Lisbon"
-  },
-  {
     "icao": "LPFL",
     "iata": "FLW",
     "name": "Flores Airport",
@@ -49017,6 +49005,18 @@
     "elevation": 269,
     "lat": 36.36277771,
     "lon": 36.2822227478,
+    "tz": "Europe/Istanbul"
+  },
+  {
+    "icao": "LTDB",
+    "iata": "COV",
+    "name": "Çukurova International Airport",
+    "city": "Tarsus",
+    "state": "Mersin",
+    "country": "TR",
+    "elevation": 19,
+    "lat": 36.892916,
+    "lon": 35.071971,
     "tz": "Europe/Istanbul"
   },
   {
@@ -74472,6 +74472,18 @@
     "tz": "America/Tortola"
   },
   {
+    "icao": "TVSA",
+    "iata": "SVD",
+    "name": "Argyle International Airport",
+    "city": "Argyle",
+    "state": "Saint-George",
+    "country": "VC",
+    "elevation": 109,
+    "lat": 13.1626683736,
+    "lon": -61.15137008,
+    "tz": "America/St_Vincent"
+  },
+  {
     "icao": "TVSB",
     "iata": "BQU",
     "name": "J F Mitchell Airport",
@@ -74517,18 +74529,6 @@
     "elevation": 16,
     "lat": 12.6001348495,
     "lon": -61.411945343,
-    "tz": "America/St_Vincent"
-  },
-  {
-    "icao": "TVSV",
-    "iata": "SVD",
-    "name": "E. T. Joshua Airport",
-    "city": "Kingstown",
-    "state": "Saint-George",
-    "country": "VC",
-    "elevation": 66,
-    "lat": 13.1443004608,
-    "lon": -61.210899353,
     "tz": "America/St_Vincent"
   },
   {
